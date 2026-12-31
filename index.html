@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Football World 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game">
+    <canvas id="pitch"></canvas>
+
+    <header class="hud">
+      <div class="team-score"><span class="crest blue">FW</span><b>2</b></div>
+      <div class="match-clock"><strong id="score">2 — 1</strong><span id="clock">64:28</span></div>
+      <div class="team-score right"><b>1</b><span class="crest red">RS</span></div>
+    </header>
+
+    <div class="player-tag"><span id="tagName">N. E11EVEN</span></div>
+
+    <div id="joystick" class="joystick"><div id="stick" class="stick"></div></div>
+
+    <div class="actions">
+      <button class="action sprint" data-action="sprint"><span>⌁</span><small>Corrida</small></button>
+      <button class="action shoot" data-action="shoot"><span>A</span><small>Chute</small></button>
+      <button class="action pass" data-action="pass"><span>B</span><small>Passe</small></button>
+      <button class="action through" data-action="through"><span>C</span><small>Enfiada</small></button>
+      <button class="action switch" data-action="switch"><span>↻</span><small>Trocar</small></button>
+    </div>
+
+    <button id="pause" class="pause" aria-label="Pause">Ⅱ</button>
+
+    <section id="menu" class="menu active">
+      <div class="menu-card">
+        <div class="logo"><span>FOOTBALL</span><strong>WORLD <b>3D</b></strong></div>
+        <p class="subtitle">MATCH EXPERIENCE</p>
+        <button id="play" class="play-button">JOGAR AMISTOSO <span>›</span></button>
+        <div class="teams">
+          <div><span class="crest blue">FW</span><strong>FOOTBALL WORLD</strong></div>
+          <span>VS</span>
+          <div><span class="crest red">RS</span><strong>ROYAL SPORT</strong></div>
+        </div>
+        <div class="footer-options">
+          <button>♬ ÁUDIO</button><button>⚙ CONFIG</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="pauseMenu" class="menu">
+      <div class="pause-card">
+        <h2>PAUSADO</h2>
+        <button id="resume">RETOMAR</button>
+        <button id="restart">REINICIAR PARTIDA</button>
+        <button id="quit">MENU PRINCIPAL</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
